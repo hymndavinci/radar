@@ -1,6 +1,51 @@
 {
   "digests": [
     {
+      "date": "2026-12-23",
+      "repos": [
+        {
+          "name": "NVIDIA/NOCA",
+          "url": "https://github.com/NVIDIA/NOCA",
+          "language": "Python",
+          "stars": 10725,
+          "summary": "NVIDIA NOCA lets an agent operate a desktop, browser, and terminal in an isolated environment.",
+          "why": "Try a workflow that downloads a report in the browser and checks its contents in the terminal."
+        },
+        {
+          "name": "alibaba/open-code-review",
+          "url": "https://github.com/alibaba/open-code-review",
+          "language": "Go",
+          "stars": 60289,
+          "summary": "Open Code Review combines rule-based checks with AI agents that comment on specific lines of code.",
+          "why": "Try it on a pull request that changes how concurrent workers share data."
+        },
+        {
+          "name": "earendil-works/pi",
+          "url": "https://github.com/earendil-works/pi",
+          "language": "TypeScript",
+          "stars": 128885,
+          "summary": "Pi provides a common API for language models, an agent loop, and a terminal interface.",
+          "why": "You can compare two models on the same coding task without rewriting the integration."
+        },
+        {
+          "name": "Jakubantalik/transitions.dev",
+          "url": "https://github.com/Jakubantalik/transitions.dev",
+          "language": "HTML",
+          "stars": 7823,
+          "summary": "This collection includes more than 40 interface transitions and instructions for coding agents.",
+          "why": "Compare several ways to expand a card into a detail page and see which one keeps the selected item easiest to follow."
+        },
+        {
+          "name": "danieldaeschle/rusty-teams",
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "language": "Rust",
+          "stars": 3832,
+          "summary": "Rusty Teams is a native desktop client for Microsoft Teams chat.",
+          "why": "If you mainly use Teams for messaging, compare its startup time and memory use with the official app."
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "repos": [
         {

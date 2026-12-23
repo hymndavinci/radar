@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>NOCA, open-code-review, pi, transitions.dev, rusty-teams</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-23.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-23.md</guid>
+      <pubDate>Wed, 23 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/NVIDIA/NOCA&quot;&gt;NVIDIA/NOCA&lt;/a&gt; (Python): NVIDIA NOCA lets an agent operate a desktop, browser, and terminal in an isolated environment. Try a workflow that downloads a report in the browser and checks its contents in the terminal.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/alibaba/open-code-review&quot;&gt;alibaba/open-code-review&lt;/a&gt; (Go): Open Code Review combines rule-based checks with AI agents that comment on specific lines of code. Try it on a pull request that changes how concurrent workers share data.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/earendil-works/pi&quot;&gt;earendil-works/pi&lt;/a&gt; (TypeScript): Pi provides a common API for language models, an agent loop, and a terminal interface. You can compare two models on the same coding task without rewriting the integration.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Jakubantalik/transitions.dev&quot;&gt;Jakubantalik/transitions.dev&lt;/a&gt; (HTML): This collection includes more than 40 interface transitions and instructions for coding agents. Compare several ways to expand a card into a detail page and see which one keeps the selected item easiest to follow.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/danieldaeschle/rusty-teams&quot;&gt;danieldaeschle/rusty-teams&lt;/a&gt; (Rust): Rusty Teams is a native desktop client for Microsoft Teams chat. If you mainly use Teams for messaging, compare its startup time and memory use with the official app.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>garak, ECC, Vibe-Trading, 3FS, techo5</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-22.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-22.md</guid>
