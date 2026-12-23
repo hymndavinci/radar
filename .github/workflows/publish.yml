@@ -1,0 +1,41 @@
+name: Publish digest
+
+# The digest agent may not push to main, so it pushes digest/YYYY-MM-DD.
+# This checks the branch and publishes its one file. A rejected branch stays
+# in place and main is not touched.
+on:
+  push:
+    branches: ["digest/**"]
+
+concurrency:
+  group: write-refs/heads/main
+
+jobs:
+  publish:
+    if: ${{ !github.event.deleted }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    env:
+      BRANCH: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/accept.mjs "$BRANCH"
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Publish to main
+        run: |
+          author="$(git log -1 --format='%an <%ae>' "origin/$BRANCH")"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add digests README.md radar.json feed.xml
+          git commit --author="$author" -m "chore(radar): add digest for ${BRANCH#digest/}"
+          git pull --rebase origin main
+          git push origin HEAD:main
+          git push origin --delete "$BRANCH"

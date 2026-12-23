@@ -50,7 +50,7 @@ Star counts are from the day each repository was featured.
 
 ## How it works
 
-Each digest is one Markdown file in [`digests/`](./digests). A workflow turns those files into this page, the JSON, and the feed.
+Each digest is one Markdown file in [`digests/`](./digests). An AI agent picks the repositories and writes the notes. A workflow [checks each digest](./scripts/accept.mjs) before publishing it, then updates this page, the JSON, and the feed.
 
 If a day has no digest by 23:17 WIB, [a fallback script](./scripts/pick.mjs) picks five repositories from GitHub search. It takes the fastest-growing one per category and skips anything already featured, unlicensed, or with a suspicious ratio of stars to forks. Those digests say they were picked automatically.
 

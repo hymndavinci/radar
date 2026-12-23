@@ -1,5 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
+import { checkChanges, checkDigest, dateFromBranch } from "../scripts/accept.mjs";
 import { renderFeed, renderReadme } from "../scripts/build.mjs";
 import { loadDigests, parseDigest, parseStars, plainText, renderDigest } from "../scripts/digest.mjs";
 import { choose, isEligible, toEntry, today } from "../scripts/pick.mjs";
@@ -65,4 +66,43 @@ test("README and feed are generated and escaped", () => {
   assert.doesNotMatch(readme, /old/);
   assert.match(renderFeed(digests), /R&amp;amp;D/);
   assert.throws(() => renderReadme("no markers", digests), /markers/);
+});
+
+const digestOf = (edit = (r) => r) =>
+  renderDigest({
+    date: "2026-12-24",
+    repos: [1, 2, 3, 4, 5].map((n) =>
+      edit({ name: `o/r${n}`, url: `https://github.com/o/r${n}`, language: "Go", stars: n, summary: "What it is.", why: "Why it matters." }, n),
+    ),
+  });
+
+test("only today's or yesterday's digest branch is accepted", () => {
+  assert.equal(dateFromBranch("digest/2026-12-24", NOW), "2026-12-24");
+  assert.equal(dateFromBranch("digest/2026-12-23", NOW), "2026-12-23");
+  for (const bad of ["digest/2026-12-25", "digest/2026-12-01", "digest/x", "main", "digest/2026-12-24/x"]) {
+    assert.throws(() => dateFromBranch(bad, NOW), undefined, bad);
+  }
+});
+
+test("a branch may add its digest and nothing else", () => {
+  const add = ":000000 100644 0000000 abc1234 A\tdigests/2026-12-24.md";
+  checkChanges(`${add}\n`, "2026-12-24");
+  for (const bad of [
+    "",
+    `${add}\n:100644 100644 a b M\tREADME.md`,
+    ":100644 100644 a b M\tdigests/2026-12-24.md",
+    ":000000 120000 0 a A\tdigests/2026-12-24.md",
+    ":000000 100644 0 a A\t.github/workflows/x.yml",
+  ]) assert.throws(() => checkChanges(bad, "2026-12-24"), undefined, bad);
+});
+
+test("digest content is checked before publishing", () => {
+  assert.equal(checkDigest("2026-12-24", digestOf(), []).repos.length, 5);
+  const reject = (markdown, published = []) => assert.throws(() => checkDigest("2026-12-24", markdown, published));
+  reject(digestOf(), [{ repos: [{ name: "O/R1" }] }]);
+  reject(digestOf((r) => ({ ...r, name: "o/same", url: "https://github.com/o/same" })));
+  reject(digestOf((r) => ({ ...r, url: "https://github.com/evil/other" })));
+  reject(digestOf((r) => ({ ...r, why: "" })));
+  reject(digestOf((r) => ({ ...r, why: "See [this](https://evil.test)" })));
+  reject(digestOf().split("\n5. ")[0]);
 });
