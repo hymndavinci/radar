@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>pydantic-ai, mise, temporal, msw, biome</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-24.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-24.md</guid>
+      <pubDate>Thu, 24 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/pydantic/pydantic-ai&quot;&gt;pydantic/pydantic-ai&lt;/a&gt; (Python): Pydantic AI is a Python framework for building agents with typed tools and structured outputs. Define a Pydantic model for the result and the agent can retry invalid responses with feedback from the validator.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/jdx/mise&quot;&gt;jdx/mise&lt;/a&gt; (Rust): mise manages development tools, environment variables, and tasks in a project configuration file. Two projects can pin different Node versions, and mise switches between them as you change directories.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/temporalio/temporal&quot;&gt;temporalio/temporal&lt;/a&gt; (Go): Temporal runs workflows and records their progress in an event history. If a worker crashes halfway through a long job, another worker can replay that history without rerunning activities already recorded as complete.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/mswjs/msw&quot;&gt;mswjs/msw&lt;/a&gt; (TypeScript): Mock Service Worker intercepts network requests in browsers and Node.js to simulate API responses. Reuse the same handlers in a browser demo and automated tests to see how the UI handles a rate limit without changing the API client.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/biomejs/biome&quot;&gt;biomejs/biome&lt;/a&gt; (Rust): Biome formats and lints web projects through a command-line tool and a language server. Run `biome check --staged` before a commit to catch formatting and lint issues in staged files without scanning the whole project.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>NOCA, open-code-review, pi, transitions.dev, rusty-teams</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-23.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-23.md</guid>

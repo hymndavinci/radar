@@ -1,6 +1,51 @@
 {
   "digests": [
     {
+      "date": "2026-12-24",
+      "repos": [
+        {
+          "name": "pydantic/pydantic-ai",
+          "url": "https://github.com/pydantic/pydantic-ai",
+          "language": "Python",
+          "stars": 21901,
+          "summary": "Pydantic AI is a Python framework for building agents with typed tools and structured outputs.",
+          "why": "Define a Pydantic model for the result and the agent can retry invalid responses with feedback from the validator."
+        },
+        {
+          "name": "jdx/mise",
+          "url": "https://github.com/jdx/mise",
+          "language": "Rust",
+          "stars": 37339,
+          "summary": "mise manages development tools, environment variables, and tasks in a project configuration file.",
+          "why": "Two projects can pin different Node versions, and mise switches between them as you change directories."
+        },
+        {
+          "name": "temporalio/temporal",
+          "url": "https://github.com/temporalio/temporal",
+          "language": "Go",
+          "stars": 25238,
+          "summary": "Temporal runs workflows and records their progress in an event history.",
+          "why": "If a worker crashes halfway through a long job, another worker can replay that history without rerunning activities already recorded as complete."
+        },
+        {
+          "name": "mswjs/msw",
+          "url": "https://github.com/mswjs/msw",
+          "language": "TypeScript",
+          "stars": 18402,
+          "summary": "Mock Service Worker intercepts network requests in browsers and Node.js to simulate API responses.",
+          "why": "Reuse the same handlers in a browser demo and automated tests to see how the UI handles a rate limit without changing the API client."
+        },
+        {
+          "name": "biomejs/biome",
+          "url": "https://github.com/biomejs/biome",
+          "language": "Rust",
+          "stars": 26512,
+          "summary": "Biome formats and lints web projects through a command-line tool and a language server.",
+          "why": "Run `biome check --staged` before a commit to catch formatting and lint issues in staged files without scanning the whole project."
+        }
+      ]
+    },
+    {
       "date": "2026-12-23",
       "repos": [
         {

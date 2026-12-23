@@ -5,27 +5,27 @@ Five open-source repositories worth a look, every day. The focus is AI agents, d
 [![Build](https://github.com/hymndavinci/radar/actions/workflows/build.yml/badge.svg)](https://github.com/hymndavinci/radar/actions/workflows/build.yml)
 
 <!-- latest:start -->
-## Latest: 2026-12-23
+## Latest: 2026-12-24
 
-1. **[NVIDIA/NOCA](https://github.com/NVIDIA/NOCA)** — `Python` · `10,725 stars`
-   - NVIDIA NOCA lets an agent operate a desktop, browser, and terminal in an isolated environment.
-   - Try a workflow that downloads a report in the browser and checks its contents in the terminal.
+1. **[pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)** — `Python` · `21,901 stars`
+   - Pydantic AI is a Python framework for building agents with typed tools and structured outputs.
+   - Define a Pydantic model for the result and the agent can retry invalid responses with feedback from the validator.
 
-2. **[alibaba/open-code-review](https://github.com/alibaba/open-code-review)** — `Go` · `60,289 stars`
-   - Open Code Review combines rule-based checks with AI agents that comment on specific lines of code.
-   - Try it on a pull request that changes how concurrent workers share data.
+2. **[jdx/mise](https://github.com/jdx/mise)** — `Rust` · `37,339 stars`
+   - mise manages development tools, environment variables, and tasks in a project configuration file.
+   - Two projects can pin different Node versions, and mise switches between them as you change directories.
 
-3. **[earendil-works/pi](https://github.com/earendil-works/pi)** — `TypeScript` · `128,885 stars`
-   - Pi provides a common API for language models, an agent loop, and a terminal interface.
-   - You can compare two models on the same coding task without rewriting the integration.
+3. **[temporalio/temporal](https://github.com/temporalio/temporal)** — `Go` · `25,238 stars`
+   - Temporal runs workflows and records their progress in an event history.
+   - If a worker crashes halfway through a long job, another worker can replay that history without rerunning activities already recorded as complete.
 
-4. **[Jakubantalik/transitions.dev](https://github.com/Jakubantalik/transitions.dev)** — `HTML` · `7,823 stars`
-   - This collection includes more than 40 interface transitions and instructions for coding agents.
-   - Compare several ways to expand a card into a detail page and see which one keeps the selected item easiest to follow.
+4. **[mswjs/msw](https://github.com/mswjs/msw)** — `TypeScript` · `18,402 stars`
+   - Mock Service Worker intercepts network requests in browsers and Node.js to simulate API responses.
+   - Reuse the same handlers in a browser demo and automated tests to see how the UI handles a rate limit without changing the API client.
 
-5. **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** — `Rust` · `3,832 stars`
-   - Rusty Teams is a native desktop client for Microsoft Teams chat.
-   - If you mainly use Teams for messaging, compare its startup time and memory use with the official app.
+5. **[biomejs/biome](https://github.com/biomejs/biome)** — `Rust` · `26,512 stars`
+   - Biome formats and lints web projects through a command-line tool and a language server.
+   - Run `biome check --staged` before a commit to catch formatting and lint issues in staged files without scanning the whole project.
 <!-- latest:end -->
 
 ## Follow along
@@ -41,6 +41,7 @@ Star counts are from the day each repository was featured.
 <!-- archive:start -->
 | Date | Repositories |
 | :--- | :--- |
+| [2026-12-24](./digests/2026-12-24.md) | [pydantic-ai](https://github.com/pydantic/pydantic-ai) · [mise](https://github.com/jdx/mise) · [temporal](https://github.com/temporalio/temporal) · [msw](https://github.com/mswjs/msw) · [biome](https://github.com/biomejs/biome) |
 | [2026-12-23](./digests/2026-12-23.md) | [NOCA](https://github.com/NVIDIA/NOCA) · [open-code-review](https://github.com/alibaba/open-code-review) · [pi](https://github.com/earendil-works/pi) · [transitions.dev](https://github.com/Jakubantalik/transitions.dev) · [rusty-teams](https://github.com/danieldaeschle/rusty-teams) |
 | [2026-12-22](./digests/2026-12-22.md) | [garak](https://github.com/NVIDIA/garak) · [ECC](https://github.com/affaan-m/ECC) · [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) · [3FS](https://github.com/deepseek-ai/3FS) · [techo5](https://github.com/HuskerMinion/techo5) |
 | [2026-12-21](./digests/2026-12-21.md) | [GNM](https://github.com/google/GNM) · [jcode](https://github.com/1jehuang/jcode) · [VoiceStudio](https://github.com/debpalash/VoiceStudio) · [OpenHack](https://github.com/openhackai/OpenHack) · [ag-ui](https://github.com/ag-ui-protocol/ag-ui) |
