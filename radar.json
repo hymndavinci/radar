@@ -1,0 +1,139 @@
+{
+  "digests": [
+    {
+      "date": "2026-12-22",
+      "repos": [
+        {
+          "name": "NVIDIA/garak",
+          "url": "https://github.com/NVIDIA/garak",
+          "language": "Python",
+          "stars": 12000,
+          "summary": "LLM vulnerability scanner that probes for jailbreaks, prompt injection, and data leaks.",
+          "why": "Good for testing your own model or agent before release."
+        },
+        {
+          "name": "affaan-m/ECC",
+          "url": "https://github.com/affaan-m/ECC",
+          "language": "JavaScript",
+          "stars": 326000,
+          "summary": "Agent harness optimization system with skills, memory, and security for Claude Code, Codex, Opencode, and Cursor.",
+          "why": "A base for a coding agent setup that stays consistent across tools."
+        },
+        {
+          "name": "HKUDS/Vibe-Trading",
+          "url": "https://github.com/HKUDS/Vibe-Trading",
+          "language": "Python",
+          "stars": 41900,
+          "summary": "Personal trading agent built on LLMs.",
+          "why": "A domain-specific agent with an architecture worth studying."
+        },
+        {
+          "name": "deepseek-ai/3FS",
+          "url": "https://github.com/deepseek-ai/3FS",
+          "language": "C++",
+          "stars": 11700,
+          "summary": "High-performance distributed file system for AI training and inference.",
+          "why": "A storage design reference for large AI workloads."
+        },
+        {
+          "name": "HuskerMinion/techo5",
+          "url": "https://github.com/HuskerMinion/techo5",
+          "language": "Go",
+          "stars": 1800,
+          "summary": "Open firmware for the Echo Show 5: Alpine Linux, no Alexa, and a voice satellite for Home Assistant.",
+          "why": "Turns an old device into local smart-home hardware."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "repos": [
+        {
+          "name": "google/GNM",
+          "url": "https://github.com/google/GNM",
+          "language": "Python",
+          "stars": 4350,
+          "summary": "Open ecosystem of parametric human models and a perception stack, starting with GNM Head.",
+          "why": "Useful for graphics, avatar, and face or body tracking research without proprietary assets."
+        },
+        {
+          "name": "1jehuang/jcode",
+          "url": "https://github.com/1jehuang/jcode",
+          "language": "Rust",
+          "stars": 23091,
+          "summary": "High-performance coding agent harness written in Rust for heavy multi-agent workflows.",
+          "why": "A light option for running many coding agents in parallel with low overhead."
+        },
+        {
+          "name": "debpalash/VoiceStudio",
+          "url": "https://github.com/debpalash/VoiceStudio",
+          "language": "Python",
+          "stars": 131588,
+          "summary": "Fully local ElevenLabs alternative: voice cloning, voice design, video dubbing, dictation, transcription, and audiobooks in 646 languages.",
+          "why": "Good for a self-hosted voice pipeline with no API costs and no data leaving your machine."
+        },
+        {
+          "name": "openhackai/OpenHack",
+          "url": "https://github.com/openhackai/OpenHack",
+          "language": "TypeScript",
+          "stars": 3014,
+          "summary": "Open-source pentest harness that brings security tools and agents into one workflow.",
+          "why": "A local red-team framework you can audit and run yourself."
+        },
+        {
+          "name": "ag-ui-protocol/ag-ui",
+          "url": "https://github.com/ag-ui-protocol/ag-ui",
+          "language": "TypeScript",
+          "stars": 23377,
+          "summary": "Agent-User Interaction protocol (AG-UI) for bringing agents into frontend apps.",
+          "why": "A practical standard for streaming events, state, and tool calls between an agent backend and its UI."
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "repos": [
+        {
+          "name": "Leonxlnx/cinetic",
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "language": "TypeScript",
+          "stars": 6221,
+          "summary": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "why": "Handy for product demo videos or a landing page showcase made straight from code."
+        },
+        {
+          "name": "fastrepl/anarlog",
+          "url": "https://github.com/fastrepl/anarlog",
+          "language": "Rust",
+          "stars": 11413,
+          "summary": "Open-source, local-first AI notepad for private meetings (local SQLite, BYOK, native Rust/GPUI).",
+          "why": "A light, private way to take meeting notes without a bot joining the call."
+        },
+        {
+          "name": "HiveForensics-AI/knolo-core",
+          "url": "https://github.com/HiveForensics-AI/knolo-core",
+          "language": "JavaScript",
+          "stars": 639,
+          "summary": "Open framework for AI agents to pack and share verifiable Knowledge Images locally over MCP without a vector DB.",
+          "why": "Useful for sharing context between agents in a deterministic, lightweight way."
+        },
+        {
+          "name": "0x4m4/hexstrike-ai",
+          "url": "https://github.com/0x4m4/hexstrike-ai",
+          "language": "Python",
+          "stars": 16080,
+          "summary": "MCP server that lets AI agents orchestrate 150+ security tools for pentesting and vulnerability discovery.",
+          "why": "A reference for large-scale MCP architecture in security research. Use it only in a lab or on authorized targets."
+        },
+        {
+          "name": "antirez/ds4",
+          "url": "https://github.com/antirez/ds4",
+          "language": "C",
+          "stars": 24969,
+          "summary": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA, and ROCm.",
+          "why": "A minimalist C implementation from antirez for studying local LLM inference up close."
+        }
+      ]
+    }
+  ]
+}

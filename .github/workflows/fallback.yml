@@ -1,0 +1,33 @@
+name: Fallback digest
+
+# Runs at 23:17 WIB and does nothing if the day already has a digest.
+on:
+  schedule:
+    - cron: "17 16 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: write-refs/heads/main
+
+jobs:
+  pick:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm run pick
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit the digest
+        run: |
+          git add digests README.md radar.json feed.xml
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(radar): add fallback digest"
+          git pull --rebase
+          git push

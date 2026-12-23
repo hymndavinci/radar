@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>radar</title>
+    <link>https://github.com/hymndavinci/radar</link>
+    <atom:link href="https://raw.githubusercontent.com/hymndavinci/radar/main/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Five open-source repositories worth a look, every day.</description>
+    <language>en</language>
+    <item>
+      <title>garak, ECC, Vibe-Trading, 3FS, techo5</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-22.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-22.md</guid>
+      <pubDate>Tue, 22 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/NVIDIA/garak&quot;&gt;NVIDIA/garak&lt;/a&gt; (Python): LLM vulnerability scanner that probes for jailbreaks, prompt injection, and data leaks. Good for testing your own model or agent before release.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/affaan-m/ECC&quot;&gt;affaan-m/ECC&lt;/a&gt; (JavaScript): Agent harness optimization system with skills, memory, and security for Claude Code, Codex, Opencode, and Cursor. A base for a coding agent setup that stays consistent across tools.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/HKUDS/Vibe-Trading&quot;&gt;HKUDS/Vibe-Trading&lt;/a&gt; (Python): Personal trading agent built on LLMs. A domain-specific agent with an architecture worth studying.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/deepseek-ai/3FS&quot;&gt;deepseek-ai/3FS&lt;/a&gt; (C++): High-performance distributed file system for AI training and inference. A storage design reference for large AI workloads.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/HuskerMinion/techo5&quot;&gt;HuskerMinion/techo5&lt;/a&gt; (Go): Open firmware for the Echo Show 5: Alpine Linux, no Alexa, and a voice satellite for Home Assistant. Turns an old device into local smart-home hardware.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>GNM, jcode, VoiceStudio, OpenHack, ag-ui</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-21.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-21.md</guid>
+      <pubDate>Mon, 21 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/google/GNM&quot;&gt;google/GNM&lt;/a&gt; (Python): Open ecosystem of parametric human models and a perception stack, starting with GNM Head. Useful for graphics, avatar, and face or body tracking research without proprietary assets.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/1jehuang/jcode&quot;&gt;1jehuang/jcode&lt;/a&gt; (Rust): High-performance coding agent harness written in Rust for heavy multi-agent workflows. A light option for running many coding agents in parallel with low overhead.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/debpalash/VoiceStudio&quot;&gt;debpalash/VoiceStudio&lt;/a&gt; (Python): Fully local ElevenLabs alternative: voice cloning, voice design, video dubbing, dictation, transcription, and audiobooks in 646 languages. Good for a self-hosted voice pipeline with no API costs and no data leaving your machine.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/openhackai/OpenHack&quot;&gt;openhackai/OpenHack&lt;/a&gt; (TypeScript): Open-source pentest harness that brings security tools and agents into one workflow. A local red-team framework you can audit and run yourself.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/ag-ui-protocol/ag-ui&quot;&gt;ag-ui-protocol/ag-ui&lt;/a&gt; (TypeScript): Agent-User Interaction protocol (AG-UI) for bringing agents into frontend apps. A practical standard for streaming events, state, and tool calls between an agent backend and its UI.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
+      <title>cinetic, anarlog, knolo-core, hexstrike-ai, ds4</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-20.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-20.md</guid>
+      <pubDate>Sun, 20 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Leonxlnx/cinetic&quot;&gt;Leonxlnx/cinetic&lt;/a&gt; (TypeScript): Cinematic launch films and motion design from code, directed by your coding agent. Handy for product demo videos or a landing page showcase made straight from code.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/fastrepl/anarlog&quot;&gt;fastrepl/anarlog&lt;/a&gt; (Rust): Open-source, local-first AI notepad for private meetings (local SQLite, BYOK, native Rust/GPUI). A light, private way to take meeting notes without a bot joining the call.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/HiveForensics-AI/knolo-core&quot;&gt;HiveForensics-AI/knolo-core&lt;/a&gt; (JavaScript): Open framework for AI agents to pack and share verifiable Knowledge Images locally over MCP without a vector DB. Useful for sharing context between agents in a deterministic, lightweight way.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/0x4m4/hexstrike-ai&quot;&gt;0x4m4/hexstrike-ai&lt;/a&gt; (Python): MCP server that lets AI agents orchestrate 150+ security tools for pentesting and vulnerability discovery. A reference for large-scale MCP architecture in security research. Use it only in a lab or on authorized targets.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/antirez/ds4&quot;&gt;antirez/ds4&lt;/a&gt; (C): DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA, and ROCm. A minimalist C implementation from antirez for studying local LLM inference up close.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+  </channel>
+</rss>

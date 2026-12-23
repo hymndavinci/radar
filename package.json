@@ -1,0 +1,12 @@
+{
+  "name": "radar",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "pick": "node scripts/pick.mjs",
+    "test": "node --test"
+  }
+}
