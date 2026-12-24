@@ -5,27 +5,27 @@ Five open-source repositories worth a look, every day. The focus is AI agents, d
 [![Build](https://github.com/hymndavinci/radar/actions/workflows/build.yml/badge.svg)](https://github.com/hymndavinci/radar/actions/workflows/build.yml)
 
 <!-- latest:start -->
-## Latest: 2026-12-24
+## Latest: 2026-12-25
 
-1. **[pydantic/pydantic-ai](https://github.com/pydantic/pydantic-ai)** — `Python` · `21,901 stars`
-   - Pydantic AI is a Python framework for building agents with typed tools and structured outputs.
-   - Define a Pydantic model for the result and the agent can retry invalid responses with feedback from the validator.
+1. **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** — `Rust` · `37,493 stars`
+   - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
+   - Tagged ai-agents. 22 days old, about 1,704 stars a day, GPL-3.0 license.
 
-2. **[jdx/mise](https://github.com/jdx/mise)** — `Rust` · `37,339 stars`
-   - mise manages development tools, environment variables, and tasks in a project configuration file.
-   - Two projects can pin different Node versions, and mise switches between them as you change directories.
+2. **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** — `Python` · `28,184 stars`
+   - Open-source plugin for designing and reviewing software with agents
+   - Tagged developer-tools. 102 days old, about 276 stars a day, Apache-2.0 license.
 
-3. **[temporalio/temporal](https://github.com/temporalio/temporal)** — `Go` · `25,238 stars`
-   - Temporal runs workflows and records their progress in an event history.
-   - If a worker crashes halfway through a long job, another worker can replay that history without rerunning activities already recorded as complete.
+3. **[xingrui7878-crypto/LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop)** — `TypeScript` · `591 stars`
+   - LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP…
+   - Tagged workflow-automation. 2 days old, about 296 stars a day, MIT license.
 
-4. **[mswjs/msw](https://github.com/mswjs/msw)** — `TypeScript` · `18,402 stars`
-   - Mock Service Worker intercepts network requests in browsers and Node.js to simulate API responses.
-   - Reuse the same handlers in a browser demo and automated tests to see how the UI handles a rate limit without changing the API client.
+4. **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** — `Go` · `51,567 stars`
+   - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
+   - Tagged nextjs. 77 days old, about 670 stars a day, AGPL-3.0 license.
 
-5. **[biomejs/biome](https://github.com/biomejs/biome)** — `Rust` · `26,512 stars`
-   - Biome formats and lints web projects through a command-line tool and a language server.
-   - Run `biome check --staged` before a commit to catch formatting and lint issues in staged files without scanning the whole project.
+5. **[simplexai-labs/linger](https://github.com/simplexai-labs/linger)** — `TypeScript` · `7,054 stars`
+   - Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness…
+   - Tagged local-llm. 44 days old, about 160 stars a day, custom license.
 <!-- latest:end -->
 
 ## Follow along
@@ -41,6 +41,7 @@ Star counts are from the day each repository was featured.
 <!-- archive:start -->
 | Date | Repositories |
 | :--- | :--- |
+| [2026-12-25](./digests/2026-12-25.md) | [sculta](https://github.com/wrong-nebula/sculta) · [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) · [LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop) · [ARTEX](https://github.com/BaaRai/ARTEX) · [linger](https://github.com/simplexai-labs/linger) |
 | [2026-12-24](./digests/2026-12-24.md) | [pydantic-ai](https://github.com/pydantic/pydantic-ai) · [mise](https://github.com/jdx/mise) · [temporal](https://github.com/temporalio/temporal) · [msw](https://github.com/mswjs/msw) · [biome](https://github.com/biomejs/biome) |
 | [2026-12-23](./digests/2026-12-23.md) | [NOCA](https://github.com/NVIDIA/NOCA) · [open-code-review](https://github.com/alibaba/open-code-review) · [pi](https://github.com/earendil-works/pi) · [transitions.dev](https://github.com/Jakubantalik/transitions.dev) · [rusty-teams](https://github.com/danieldaeschle/rusty-teams) |
 | [2026-12-22](./digests/2026-12-22.md) | [garak](https://github.com/NVIDIA/garak) · [ECC](https://github.com/affaan-m/ECC) · [Vibe-Trading](https://github.com/HKUDS/Vibe-Trading) · [3FS](https://github.com/deepseek-ai/3FS) · [techo5](https://github.com/HuskerMinion/techo5) |

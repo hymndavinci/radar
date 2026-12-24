@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>sculta, elephant-goldfish-model, LokoSpace-AI-Desktop, ARTEX, linger</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-25.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-25.md</guid>
+      <pubDate>Fri, 25 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/wrong-nebula/sculta&quot;&gt;wrong-nebula/sculta&lt;/a&gt; (Rust): A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server Tagged ai-agents. 22 days old, about 1,704 stars a day, GPL-3.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/google/elephant-goldfish-model&quot;&gt;google/elephant-goldfish-model&lt;/a&gt; (Python): Open-source plugin for designing and reviewing software with agents Tagged developer-tools. 102 days old, about 276 stars a day, Apache-2.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop&quot;&gt;xingrui7878-crypto/LokoSpace-AI-Desktop&lt;/a&gt; (TypeScript): LokoSpace AI Desktop — Multi-agent workspace, Agent Harness &amp;amp; AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP… Tagged workflow-automation. 2 days old, about 296 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/BaaRai/ARTEX&quot;&gt;BaaRai/ARTEX&lt;/a&gt; (Go): ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. Tagged nextjs. 77 days old, about 670 stars a day, AGPL-3.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/simplexai-labs/linger&quot;&gt;simplexai-labs/linger&lt;/a&gt; (TypeScript): Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness… Tagged local-llm. 44 days old, about 160 stars a day, custom license.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>pydantic-ai, mise, temporal, msw, biome</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-24.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-24.md</guid>

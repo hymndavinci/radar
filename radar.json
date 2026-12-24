@@ -1,6 +1,51 @@
 {
   "digests": [
     {
+      "date": "2026-12-25",
+      "repos": [
+        {
+          "name": "wrong-nebula/sculta",
+          "url": "https://github.com/wrong-nebula/sculta",
+          "language": "Rust",
+          "stars": 37493,
+          "summary": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server",
+          "why": "Tagged ai-agents. 22 days old, about 1,704 stars a day, GPL-3.0 license."
+        },
+        {
+          "name": "google/elephant-goldfish-model",
+          "url": "https://github.com/google/elephant-goldfish-model",
+          "language": "Python",
+          "stars": 28184,
+          "summary": "Open-source plugin for designing and reviewing software with agents",
+          "why": "Tagged developer-tools. 102 days old, about 276 stars a day, Apache-2.0 license."
+        },
+        {
+          "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+          "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+          "language": "TypeScript",
+          "stars": 591,
+          "summary": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP…",
+          "why": "Tagged workflow-automation. 2 days old, about 296 stars a day, MIT license."
+        },
+        {
+          "name": "BaaRai/ARTEX",
+          "url": "https://github.com/BaaRai/ARTEX",
+          "language": "Go",
+          "stars": 51567,
+          "summary": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+          "why": "Tagged nextjs. 77 days old, about 670 stars a day, AGPL-3.0 license."
+        },
+        {
+          "name": "simplexai-labs/linger",
+          "url": "https://github.com/simplexai-labs/linger",
+          "language": "TypeScript",
+          "stars": 7054,
+          "summary": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness…",
+          "why": "Tagged local-llm. 44 days old, about 160 stars a day, custom license."
+        }
+      ]
+    },
+    {
       "date": "2026-12-24",
       "repos": [
         {
