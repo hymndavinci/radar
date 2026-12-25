@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>dsh-our-free-model, openidea, Mika, unslop-anything, TerpPilot</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-26.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-26.md</guid>
+      <pubDate>Sat, 26 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Ebony-Vinyl/dsh-our-free-model&quot;&gt;Ebony-Vinyl/dsh-our-free-model&lt;/a&gt; (JavaScript): 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic /… Tagged ai-agents. 92 days old, about 1,107 stars a day, custom license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/l0ng-ai/openidea&quot;&gt;l0ng-ai/openidea&lt;/a&gt; (TypeScript): Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux. Tagged developer-tools. 65 days old, about 264 stars a day, Apache-2.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/wangzan101/Mika&quot;&gt;wangzan101/Mika&lt;/a&gt; (Kotlin): An on-device AI agent for Android that operates apps and the web to get things done for you. Tagged automation. 57 days old, about 213 stars a day, Apache-2.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/erkamyaman/unslop-anything&quot;&gt;erkamyaman/unslop-anything&lt;/a&gt; (JavaScript): Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites. Tagged frontend. 46 days old, about 114 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/OnlyTerp/TerpPilot&quot;&gt;OnlyTerp/TerpPilot&lt;/a&gt; (Python): Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you. Tagged local-llm. 2 days old, about 185 stars a day, Apache-2.0 license.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>sculta, elephant-goldfish-model, LokoSpace-AI-Desktop, ARTEX, linger</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-25.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-25.md</guid>

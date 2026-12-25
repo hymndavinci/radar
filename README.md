@@ -5,27 +5,27 @@ Five open-source repositories worth a look, every day. The focus is AI agents, d
 [![Build](https://github.com/hymndavinci/radar/actions/workflows/build.yml/badge.svg)](https://github.com/hymndavinci/radar/actions/workflows/build.yml)
 
 <!-- latest:start -->
-## Latest: 2026-12-25
+## Latest: 2026-12-26
 
-1. **[wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)** — `Rust` · `37,493 stars`
-   - A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server
-   - Tagged ai-agents. 22 days old, about 1,704 stars a day, GPL-3.0 license.
+1. **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — `JavaScript` · `101,828 stars`
+   - 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic /…
+   - Tagged ai-agents. 92 days old, about 1,107 stars a day, custom license.
 
-2. **[google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model)** — `Python` · `28,184 stars`
-   - Open-source plugin for designing and reviewing software with agents
-   - Tagged developer-tools. 102 days old, about 276 stars a day, Apache-2.0 license.
+2. **[l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)** — `TypeScript` · `17,163 stars`
+   - Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.
+   - Tagged developer-tools. 65 days old, about 264 stars a day, Apache-2.0 license.
 
-3. **[xingrui7878-crypto/LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop)** — `TypeScript` · `591 stars`
-   - LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP…
-   - Tagged workflow-automation. 2 days old, about 296 stars a day, MIT license.
+3. **[wangzan101/Mika](https://github.com/wangzan101/Mika)** — `Kotlin` · `12,154 stars`
+   - An on-device AI agent for Android that operates apps and the web to get things done for you.
+   - Tagged automation. 57 days old, about 213 stars a day, Apache-2.0 license.
 
-4. **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** — `Go` · `51,567 stars`
-   - ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-   - Tagged nextjs. 77 days old, about 670 stars a day, AGPL-3.0 license.
+4. **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)** — `JavaScript` · `5,240 stars`
+   - Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
+   - Tagged frontend. 46 days old, about 114 stars a day, MIT license.
 
-5. **[simplexai-labs/linger](https://github.com/simplexai-labs/linger)** — `TypeScript` · `7,054 stars`
-   - Linger is An Open-Source Personal Agent That Runs Fully on Your PC. We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness…
-   - Tagged local-llm. 44 days old, about 160 stars a day, custom license.
+5. **[OnlyTerp/TerpPilot](https://github.com/OnlyTerp/TerpPilot)** — `Python` · `370 stars`
+   - Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.
+   - Tagged local-llm. 2 days old, about 185 stars a day, Apache-2.0 license.
 <!-- latest:end -->
 
 ## Follow along
@@ -41,6 +41,7 @@ Star counts are from the day each repository was featured.
 <!-- archive:start -->
 | Date | Repositories |
 | :--- | :--- |
+| [2026-12-26](./digests/2026-12-26.md) | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) · [openidea](https://github.com/l0ng-ai/openidea) · [Mika](https://github.com/wangzan101/Mika) · [unslop-anything](https://github.com/erkamyaman/unslop-anything) · [TerpPilot](https://github.com/OnlyTerp/TerpPilot) |
 | [2026-12-25](./digests/2026-12-25.md) | [sculta](https://github.com/wrong-nebula/sculta) · [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) · [LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop) · [ARTEX](https://github.com/BaaRai/ARTEX) · [linger](https://github.com/simplexai-labs/linger) |
 | [2026-12-24](./digests/2026-12-24.md) | [pydantic-ai](https://github.com/pydantic/pydantic-ai) · [mise](https://github.com/jdx/mise) · [temporal](https://github.com/temporalio/temporal) · [msw](https://github.com/mswjs/msw) · [biome](https://github.com/biomejs/biome) |
 | [2026-12-23](./digests/2026-12-23.md) | [NOCA](https://github.com/NVIDIA/NOCA) · [open-code-review](https://github.com/alibaba/open-code-review) · [pi](https://github.com/earendil-works/pi) · [transitions.dev](https://github.com/Jakubantalik/transitions.dev) · [rusty-teams](https://github.com/danieldaeschle/rusty-teams) |

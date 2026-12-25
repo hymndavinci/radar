@@ -1,6 +1,51 @@
 {
   "digests": [
     {
+      "date": "2026-12-26",
+      "repos": [
+        {
+          "name": "Ebony-Vinyl/dsh-our-free-model",
+          "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
+          "language": "JavaScript",
+          "stars": 101828,
+          "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic /…",
+          "why": "Tagged ai-agents. 92 days old, about 1,107 stars a day, custom license."
+        },
+        {
+          "name": "l0ng-ai/openidea",
+          "url": "https://github.com/l0ng-ai/openidea",
+          "language": "TypeScript",
+          "stars": 17163,
+          "summary": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
+          "why": "Tagged developer-tools. 65 days old, about 264 stars a day, Apache-2.0 license."
+        },
+        {
+          "name": "wangzan101/Mika",
+          "url": "https://github.com/wangzan101/Mika",
+          "language": "Kotlin",
+          "stars": 12154,
+          "summary": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
+          "why": "Tagged automation. 57 days old, about 213 stars a day, Apache-2.0 license."
+        },
+        {
+          "name": "erkamyaman/unslop-anything",
+          "url": "https://github.com/erkamyaman/unslop-anything",
+          "language": "JavaScript",
+          "stars": 5240,
+          "summary": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.",
+          "why": "Tagged frontend. 46 days old, about 114 stars a day, MIT license."
+        },
+        {
+          "name": "OnlyTerp/TerpPilot",
+          "url": "https://github.com/OnlyTerp/TerpPilot",
+          "language": "Python",
+          "stars": 370,
+          "summary": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
+          "why": "Tagged local-llm. 2 days old, about 185 stars a day, Apache-2.0 license."
+        }
+      ]
+    },
+    {
       "date": "2026-12-25",
       "repos": [
         {
