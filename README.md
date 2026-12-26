@@ -5,27 +5,27 @@ Five open-source repositories worth a look, every day. The focus is AI agents, d
 [![Build](https://github.com/hymndavinci/radar/actions/workflows/build.yml/badge.svg)](https://github.com/hymndavinci/radar/actions/workflows/build.yml)
 
 <!-- latest:start -->
-## Latest: 2026-12-26
+## Latest: 2026-12-27
 
-1. **[Ebony-Vinyl/dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model)** — `JavaScript` · `101,828 stars`
-   - 无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic /…
-   - Tagged ai-agents. 92 days old, about 1,107 stars a day, custom license.
+1. **[Bndrwe/bob](https://github.com/Bndrwe/bob)** — `Python` · `4,257 stars`
+   - A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.
+   - Tagged ai-agents. 7 days old, about 608 stars a day, MIT license.
 
-2. **[l0ng-ai/openidea](https://github.com/l0ng-ai/openidea)** — `TypeScript` · `17,163 stars`
-   - Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.
-   - Tagged developer-tools. 65 days old, about 264 stars a day, Apache-2.0 license.
+2. **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** — `Rust` · `8,319 stars`
+   - Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
+   - Tagged developer-tools. 35 days old, about 238 stars a day, Apache-2.0 license.
 
-3. **[wangzan101/Mika](https://github.com/wangzan101/Mika)** — `Kotlin` · `12,154 stars`
-   - An on-device AI agent for Android that operates apps and the web to get things done for you.
-   - Tagged automation. 57 days old, about 213 stars a day, Apache-2.0 license.
+3. **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — `JavaScript` · `1,828 stars`
+   - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
+   - Tagged automation. 1 day old, about 1,828 stars a day, MIT license.
 
-4. **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)** — `JavaScript` · `5,240 stars`
-   - Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.
-   - Tagged frontend. 46 days old, about 114 stars a day, MIT license.
+4. **[lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)** — `TypeScript` · `11,265 stars`
+   - Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.
+   - Tagged nextjs. 115 days old, about 98 stars a day, MIT license.
 
-5. **[OnlyTerp/TerpPilot](https://github.com/OnlyTerp/TerpPilot)** — `Python` · `370 stars`
-   - Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.
-   - Tagged local-llm. 2 days old, about 185 stars a day, Apache-2.0 license.
+5. **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — `C++` · `10,209 stars`
+   - Local inference engine optimized for NVIDIA Blackwell
+   - Tagged local-llm. 80 days old, about 128 stars a day, MIT license.
 <!-- latest:end -->
 
 ## Follow along
@@ -41,6 +41,7 @@ Star counts are from the day each repository was featured.
 <!-- archive:start -->
 | Date | Repositories |
 | :--- | :--- |
+| [2026-12-27](./digests/2026-12-27.md) | [bob](https://github.com/Bndrwe/bob) · [fast-anything](https://github.com/EL4CTEO/fast-anything) · [blood-browser](https://github.com/context-dot-dev/blood-browser) · [m3e-canvas](https://github.com/lnkiai/m3e-canvas) · [basalt](https://github.com/jesdga95/basalt) |
 | [2026-12-26](./digests/2026-12-26.md) | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) · [openidea](https://github.com/l0ng-ai/openidea) · [Mika](https://github.com/wangzan101/Mika) · [unslop-anything](https://github.com/erkamyaman/unslop-anything) · [TerpPilot](https://github.com/OnlyTerp/TerpPilot) |
 | [2026-12-25](./digests/2026-12-25.md) | [sculta](https://github.com/wrong-nebula/sculta) · [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) · [LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop) · [ARTEX](https://github.com/BaaRai/ARTEX) · [linger](https://github.com/simplexai-labs/linger) |
 | [2026-12-24](./digests/2026-12-24.md) | [pydantic-ai](https://github.com/pydantic/pydantic-ai) · [mise](https://github.com/jdx/mise) · [temporal](https://github.com/temporalio/temporal) · [msw](https://github.com/mswjs/msw) · [biome](https://github.com/biomejs/biome) |

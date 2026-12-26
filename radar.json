@@ -1,6 +1,51 @@
 {
   "digests": [
     {
+      "date": "2026-12-27",
+      "repos": [
+        {
+          "name": "Bndrwe/bob",
+          "url": "https://github.com/Bndrwe/bob",
+          "language": "Python",
+          "stars": 4257,
+          "summary": "A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.",
+          "why": "Tagged ai-agents. 7 days old, about 608 stars a day, MIT license."
+        },
+        {
+          "name": "EL4CTEO/fast-anything",
+          "url": "https://github.com/EL4CTEO/fast-anything",
+          "language": "Rust",
+          "stars": 8319,
+          "summary": "Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.",
+          "why": "Tagged developer-tools. 35 days old, about 238 stars a day, Apache-2.0 license."
+        },
+        {
+          "name": "context-dot-dev/blood-browser",
+          "url": "https://github.com/context-dot-dev/blood-browser",
+          "language": "JavaScript",
+          "stars": 1828,
+          "summary": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+          "why": "Tagged automation. 1 day old, about 1,828 stars a day, MIT license."
+        },
+        {
+          "name": "lnkiai/m3e-canvas",
+          "url": "https://github.com/lnkiai/m3e-canvas",
+          "language": "TypeScript",
+          "stars": 11265,
+          "summary": "Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.",
+          "why": "Tagged nextjs. 115 days old, about 98 stars a day, MIT license."
+        },
+        {
+          "name": "jesdga95/basalt",
+          "url": "https://github.com/jesdga95/basalt",
+          "language": "C++",
+          "stars": 10209,
+          "summary": "Local inference engine optimized for NVIDIA Blackwell",
+          "why": "Tagged local-llm. 80 days old, about 128 stars a day, MIT license."
+        }
+      ]
+    },
+    {
       "date": "2026-12-26",
       "repos": [
         {

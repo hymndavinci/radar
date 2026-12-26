@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>bob, fast-anything, blood-browser, m3e-canvas, basalt</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-27.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-27.md</guid>
+      <pubDate>Sun, 27 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Bndrwe/bob&quot;&gt;Bndrwe/bob&lt;/a&gt; (Python): A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies. Tagged ai-agents. 7 days old, about 608 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/EL4CTEO/fast-anything&quot;&gt;EL4CTEO/fast-anything&lt;/a&gt; (Rust): Find what&amp;apos;s slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents. Tagged developer-tools. 35 days old, about 238 stars a day, Apache-2.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/context-dot-dev/blood-browser&quot;&gt;context-dot-dev/blood-browser&lt;/a&gt; (JavaScript): A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file Tagged automation. 1 day old, about 1,828 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/lnkiai/m3e-canvas&quot;&gt;lnkiai/m3e-canvas&lt;/a&gt; (TypeScript): Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts. Tagged nextjs. 115 days old, about 98 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/jesdga95/basalt&quot;&gt;jesdga95/basalt&lt;/a&gt; (C++): Local inference engine optimized for NVIDIA Blackwell Tagged local-llm. 80 days old, about 128 stars a day, MIT license.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>dsh-our-free-model, openidea, Mika, unslop-anything, TerpPilot</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-26.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-26.md</guid>
