@@ -1,6 +1,51 @@
 {
   "digests": [
     {
+      "date": "2026-12-28",
+      "repos": [
+        {
+          "name": "yetone/magpie",
+          "url": "https://github.com/yetone/magpie",
+          "language": "Go",
+          "stars": 52772,
+          "summary": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
+          "why": "Tagged ai-agents. 95 days old, about 555 stars a day, MIT license."
+        },
+        {
+          "name": "anshpay/simbox",
+          "url": "https://github.com/anshpay/simbox",
+          "language": "Python",
+          "stars": 3798,
+          "summary": "Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.",
+          "why": "Tagged devtools. 19 days old, about 200 stars a day, MIT license."
+        },
+        {
+          "name": "erkamyaman/sleepytoken",
+          "url": "https://github.com/erkamyaman/sleepytoken",
+          "language": "Rust",
+          "stars": 2863,
+          "summary": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+          "why": "Tagged automation. 19 days old, about 151 stars a day, MIT license."
+        },
+        {
+          "name": "madewithcue/cuedesign",
+          "url": "https://github.com/madewithcue/cuedesign",
+          "language": "TypeScript",
+          "stars": 300,
+          "summary": "75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones on cue",
+          "why": "Tagged nextjs. 2 days old, about 150 stars a day, custom license."
+        },
+        {
+          "name": "iamajmeena/neonclipping",
+          "url": "https://github.com/iamajmeena/neonclipping",
+          "language": "Python",
+          "stars": 3847,
+          "summary": "Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+          "why": "Tagged local-llm. 38 days old, about 101 stars a day, AGPL-3.0 license."
+        }
+      ]
+    },
+    {
       "date": "2026-12-27",
       "repos": [
         {

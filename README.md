@@ -5,27 +5,27 @@ Five open-source repositories worth a look, every day. The focus is AI agents, d
 [![Build](https://github.com/hymndavinci/radar/actions/workflows/build.yml/badge.svg)](https://github.com/hymndavinci/radar/actions/workflows/build.yml)
 
 <!-- latest:start -->
-## Latest: 2026-12-27
+## Latest: 2026-12-28
 
-1. **[Bndrwe/bob](https://github.com/Bndrwe/bob)** — `Python` · `4,257 stars`
-   - A 3D modeling, lighting and rendering engine for AI agents. One small file, no dependencies.
-   - Tagged ai-agents. 7 days old, about 608 stars a day, MIT license.
+1. **[yetone/magpie](https://github.com/yetone/magpie)** — `Go` · `52,772 stars`
+   - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
+   - Tagged ai-agents. 95 days old, about 555 stars a day, MIT license.
 
-2. **[EL4CTEO/fast-anything](https://github.com/EL4CTEO/fast-anything)** — `Rust` · `8,319 stars`
-   - Find what's slow, test a fix in a private copy and prove the time saved, with the diff and the memory cost. CLI, MCP server and plugin for coding agents.
-   - Tagged developer-tools. 35 days old, about 238 stars a day, Apache-2.0 license.
+2. **[anshpay/simbox](https://github.com/anshpay/simbox)** — `Python` · `3,798 stars`
+   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
+   - Tagged devtools. 19 days old, about 200 stars a day, MIT license.
 
-3. **[context-dot-dev/blood-browser](https://github.com/context-dot-dev/blood-browser)** — `JavaScript` · `1,828 stars`
-   - A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file
-   - Tagged automation. 1 day old, about 1,828 stars a day, MIT license.
+3. **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** — `Rust` · `2,863 stars`
+   - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
+   - Tagged automation. 19 days old, about 151 stars a day, MIT license.
 
-4. **[lnkiai/m3e-canvas](https://github.com/lnkiai/m3e-canvas)** — `TypeScript` · `11,265 stars`
-   - Sketch Material 3 Expressive screens in the browser and turn them into vibe-coding prompts.
-   - Tagged nextjs. 115 days old, about 98 stars a day, MIT license.
+4. **[madewithcue/cuedesign](https://github.com/madewithcue/cuedesign)** — `TypeScript` · `300 stars`
+   - 75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones on cue
+   - Tagged nextjs. 2 days old, about 150 stars a day, custom license.
 
-5. **[jesdga95/basalt](https://github.com/jesdga95/basalt)** — `C++` · `10,209 stars`
-   - Local inference engine optimized for NVIDIA Blackwell
-   - Tagged local-llm. 80 days old, about 128 stars a day, MIT license.
+5. **[iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping)** — `Python` · `3,847 stars`
+   - Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).
+   - Tagged local-llm. 38 days old, about 101 stars a day, AGPL-3.0 license.
 <!-- latest:end -->
 
 ## Follow along
@@ -41,6 +41,7 @@ Star counts are from the day each repository was featured.
 <!-- archive:start -->
 | Date | Repositories |
 | :--- | :--- |
+| [2026-12-28](./digests/2026-12-28.md) | [magpie](https://github.com/yetone/magpie) · [simbox](https://github.com/anshpay/simbox) · [sleepytoken](https://github.com/erkamyaman/sleepytoken) · [cuedesign](https://github.com/madewithcue/cuedesign) · [neonclipping](https://github.com/iamajmeena/neonclipping) |
 | [2026-12-27](./digests/2026-12-27.md) | [bob](https://github.com/Bndrwe/bob) · [fast-anything](https://github.com/EL4CTEO/fast-anything) · [blood-browser](https://github.com/context-dot-dev/blood-browser) · [m3e-canvas](https://github.com/lnkiai/m3e-canvas) · [basalt](https://github.com/jesdga95/basalt) |
 | [2026-12-26](./digests/2026-12-26.md) | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) · [openidea](https://github.com/l0ng-ai/openidea) · [Mika](https://github.com/wangzan101/Mika) · [unslop-anything](https://github.com/erkamyaman/unslop-anything) · [TerpPilot](https://github.com/OnlyTerp/TerpPilot) |
 | [2026-12-25](./digests/2026-12-25.md) | [sculta](https://github.com/wrong-nebula/sculta) · [elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) · [LokoSpace-AI-Desktop](https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop) · [ARTEX](https://github.com/BaaRai/ARTEX) · [linger](https://github.com/simplexai-labs/linger) |

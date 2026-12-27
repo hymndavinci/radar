@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>magpie, simbox, sleepytoken, cuedesign, neonclipping</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-28.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-28.md</guid>
+      <pubDate>Mon, 28 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/yetone/magpie&quot;&gt;yetone/magpie&lt;/a&gt; (Go): Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over. Tagged ai-agents. 95 days old, about 555 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/anshpay/simbox&quot;&gt;anshpay/simbox&lt;/a&gt; (Python): Open-source execution fabric for mobile &amp;amp; Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps. Tagged devtools. 19 days old, about 200 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/erkamyaman/sleepytoken&quot;&gt;erkamyaman/sleepytoken&lt;/a&gt; (Rust): Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. Tagged automation. 19 days old, about 151 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/madewithcue/cuedesign&quot;&gt;madewithcue/cuedesign&lt;/a&gt; (TypeScript): 75+ free React components, for everyone who can&amp;apos;t afford premium but deserves quality. 400+ pro ones on cue Tagged nextjs. 2 days old, about 150 stars a day, custom license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/iamajmeena/neonclipping&quot;&gt;iamajmeena/neonclipping&lt;/a&gt; (Python): Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM). Tagged local-llm. 38 days old, about 101 stars a day, AGPL-3.0 license.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>bob, fast-anything, blood-browser, m3e-canvas, basalt</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-27.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-27.md</guid>
