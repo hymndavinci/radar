@@ -1,6 +1,51 @@
 {
   "digests": [
     {
+      "date": "2026-12-29",
+      "repos": [
+        {
+          "name": "HKUDS/Game-Anything",
+          "url": "https://github.com/HKUDS/Game-Anything",
+          "language": "JavaScript",
+          "stars": 9881,
+          "summary": "Game-Anything: Play Games. Learn Anything",
+          "why": "Tagged ai-agents. 22 days old, about 449 stars a day, MIT license."
+        },
+        {
+          "name": "stencil-hq/tern",
+          "url": "https://github.com/stencil-hq/tern",
+          "language": "Rust",
+          "stars": 3471,
+          "summary": "⌥ Terminal with the workspace wired in. Built by Stencil Labs.",
+          "why": "Tagged developer-tools. 20 days old, about 174 stars a day, MIT license."
+        },
+        {
+          "name": "KKKKhazix/agent-autoloop",
+          "url": "https://github.com/KKKKhazix/agent-autoloop",
+          "language": "TypeScript",
+          "stars": 7676,
+          "summary": "让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。",
+          "why": "Tagged automation. 55 days old, about 140 stars a day, MIT license."
+        },
+        {
+          "name": "AienTech/dossier",
+          "url": "https://github.com/AienTech/dossier",
+          "language": "TypeScript",
+          "stars": 6383,
+          "summary": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+          "why": "Tagged nextjs. 86 days old, about 74 stars a day, AGPL-3.0 license."
+        },
+        {
+          "name": "starixs/StarDive",
+          "url": "https://github.com/starixs/StarDive",
+          "language": "Python",
+          "stars": 1141,
+          "summary": "Open-source alternative to OpenAI Skydive for macOS & Windows. Native voice & screen AI agent with background AX, Agent Island, Ollama & MCP. 语音控电脑",
+          "why": "Tagged local-llm. 12 days old, about 95 stars a day, custom license."
+        }
+      ]
+    },
+    {
       "date": "2026-12-28",
       "repos": [
         {

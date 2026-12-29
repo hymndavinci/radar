@@ -5,27 +5,27 @@ Five open-source repositories worth a look, every day. The focus is AI agents, d
 [![Build](https://github.com/hymndavinci/radar/actions/workflows/build.yml/badge.svg)](https://github.com/hymndavinci/radar/actions/workflows/build.yml)
 
 <!-- latest:start -->
-## Latest: 2026-12-28
+## Latest: 2026-12-29
 
-1. **[yetone/magpie](https://github.com/yetone/magpie)** — `Go` · `52,772 stars`
-   - Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.
-   - Tagged ai-agents. 95 days old, about 555 stars a day, MIT license.
+1. **[HKUDS/Game-Anything](https://github.com/HKUDS/Game-Anything)** — `JavaScript` · `9,881 stars`
+   - Game-Anything: Play Games. Learn Anything
+   - Tagged ai-agents. 22 days old, about 449 stars a day, MIT license.
 
-2. **[anshpay/simbox](https://github.com/anshpay/simbox)** — `Python` · `3,798 stars`
-   - Open-source execution fabric for mobile & Apple development: Linux x86sim/KVM/Android, outbound Mac/device mesh, policy routing, .simtrace/.simstate, and visual sweeps.
-   - Tagged devtools. 19 days old, about 200 stars a day, MIT license.
+2. **[stencil-hq/tern](https://github.com/stencil-hq/tern)** — `Rust` · `3,471 stars`
+   - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+   - Tagged developer-tools. 20 days old, about 174 stars a day, MIT license.
 
-3. **[erkamyaman/sleepytoken](https://github.com/erkamyaman/sleepytoken)** — `Rust` · `2,863 stars`
-   - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
-   - Tagged automation. 19 days old, about 151 stars a day, MIT license.
+3. **[KKKKhazix/agent-autoloop](https://github.com/KKKKhazix/agent-autoloop)** — `TypeScript` · `7,676 stars`
+   - 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。
+   - Tagged automation. 55 days old, about 140 stars a day, MIT license.
 
-4. **[madewithcue/cuedesign](https://github.com/madewithcue/cuedesign)** — `TypeScript` · `300 stars`
-   - 75+ free React components, for everyone who can't afford premium but deserves quality. 400+ pro ones on cue
-   - Tagged nextjs. 2 days old, about 150 stars a day, custom license.
+4. **[AienTech/dossier](https://github.com/AienTech/dossier)** — `TypeScript` · `6,383 stars`
+   - A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.
+   - Tagged nextjs. 86 days old, about 74 stars a day, AGPL-3.0 license.
 
-5. **[iamajmeena/neonclipping](https://github.com/iamajmeena/neonclipping)** — `Python` · `3,847 stars`
-   - Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).
-   - Tagged local-llm. 38 days old, about 101 stars a day, AGPL-3.0 license.
+5. **[starixs/StarDive](https://github.com/starixs/StarDive)** — `Python` · `1,141 stars`
+   - Open-source alternative to OpenAI Skydive for macOS & Windows. Native voice & screen AI agent with background AX, Agent Island, Ollama & MCP. 语音控电脑
+   - Tagged local-llm. 12 days old, about 95 stars a day, custom license.
 <!-- latest:end -->
 
 ## Follow along
@@ -41,6 +41,7 @@ Star counts are from the day each repository was featured.
 <!-- archive:start -->
 | Date | Repositories |
 | :--- | :--- |
+| [2026-12-29](./digests/2026-12-29.md) | [Game-Anything](https://github.com/HKUDS/Game-Anything) · [tern](https://github.com/stencil-hq/tern) · [agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) · [dossier](https://github.com/AienTech/dossier) · [StarDive](https://github.com/starixs/StarDive) |
 | [2026-12-28](./digests/2026-12-28.md) | [magpie](https://github.com/yetone/magpie) · [simbox](https://github.com/anshpay/simbox) · [sleepytoken](https://github.com/erkamyaman/sleepytoken) · [cuedesign](https://github.com/madewithcue/cuedesign) · [neonclipping](https://github.com/iamajmeena/neonclipping) |
 | [2026-12-27](./digests/2026-12-27.md) | [bob](https://github.com/Bndrwe/bob) · [fast-anything](https://github.com/EL4CTEO/fast-anything) · [blood-browser](https://github.com/context-dot-dev/blood-browser) · [m3e-canvas](https://github.com/lnkiai/m3e-canvas) · [basalt](https://github.com/jesdga95/basalt) |
 | [2026-12-26](./digests/2026-12-26.md) | [dsh-our-free-model](https://github.com/Ebony-Vinyl/dsh-our-free-model) · [openidea](https://github.com/l0ng-ai/openidea) · [Mika](https://github.com/wangzan101/Mika) · [unslop-anything](https://github.com/erkamyaman/unslop-anything) · [TerpPilot](https://github.com/OnlyTerp/TerpPilot) |

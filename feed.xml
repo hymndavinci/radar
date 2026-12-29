@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>Game-Anything, tern, agent-autoloop, dossier, StarDive</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-29.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-29.md</guid>
+      <pubDate>Tue, 29 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/HKUDS/Game-Anything&quot;&gt;HKUDS/Game-Anything&lt;/a&gt; (JavaScript): Game-Anything: Play Games. Learn Anything Tagged ai-agents. 22 days old, about 449 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/stencil-hq/tern&quot;&gt;stencil-hq/tern&lt;/a&gt; (Rust): ⌥ Terminal with the workspace wired in. Built by Stencil Labs. Tagged developer-tools. 20 days old, about 174 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/KKKKhazix/agent-autoloop&quot;&gt;KKKKhazix/agent-autoloop&lt;/a&gt; (TypeScript): 让你的命令行 Agent 在后台自己接活、自己跟进到底；平时不烦你，遇到拿不准的事才发卡片找你拍板。 Tagged automation. 55 days old, about 140 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/AienTech/dossier&quot;&gt;AienTech/dossier&lt;/a&gt; (TypeScript): A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile. Tagged nextjs. 86 days old, about 74 stars a day, AGPL-3.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/starixs/StarDive&quot;&gt;starixs/StarDive&lt;/a&gt; (Python): Open-source alternative to OpenAI Skydive for macOS &amp;amp; Windows. Native voice &amp;amp; screen AI agent with background AX, Agent Island, Ollama &amp;amp; MCP. 语音控电脑 Tagged local-llm. 12 days old, about 95 stars a day, custom license.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>magpie, simbox, sleepytoken, cuedesign, neonclipping</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-28.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-28.md</guid>
