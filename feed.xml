@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>omega, agy-fast, bungee, bookworm, LocalMaxxer</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-30.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-30.md</guid>
+      <pubDate>Wed, 30 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/future-agi/omega&quot;&gt;future-agi/omega&lt;/a&gt; (TypeScript): Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0) Tagged ai-agents. 19 days old, about 409 stars a day, Apache-2.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/INK-Q/agy-fast&quot;&gt;INK-Q/agy-fast&lt;/a&gt; (TypeScript): Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs. Tagged developer-tools. 40 days old, about 164 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/sherwinvishesh/bungee&quot;&gt;sherwinvishesh/bungee&lt;/a&gt; (TypeScript): The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back. Tagged automation. 6 days old, about 118 stars a day, Apache-2.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/resarytrew/bookworm&quot;&gt;resarytrew/bookworm&lt;/a&gt; (TypeScript): Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf. Tagged nextjs. 3 days old, about 84 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/LocalMaxxer/LocalMaxxer&quot;&gt;LocalMaxxer/LocalMaxxer&lt;/a&gt; (Rust): Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux. Tagged local-llm. 14 days old, about 73 stars a day, MIT license.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>Game-Anything, tern, agent-autoloop, dossier, StarDive</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-29.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-29.md</guid>

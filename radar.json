@@ -1,6 +1,51 @@
 {
   "digests": [
     {
+      "date": "2026-12-30",
+      "repos": [
+        {
+          "name": "future-agi/omega",
+          "url": "https://github.com/future-agi/omega",
+          "language": "TypeScript",
+          "stars": 7773,
+          "summary": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+          "why": "Tagged ai-agents. 19 days old, about 409 stars a day, Apache-2.0 license."
+        },
+        {
+          "name": "INK-Q/agy-fast",
+          "url": "https://github.com/INK-Q/agy-fast",
+          "language": "TypeScript",
+          "stars": 6565,
+          "summary": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+          "why": "Tagged developer-tools. 40 days old, about 164 stars a day, MIT license."
+        },
+        {
+          "name": "sherwinvishesh/bungee",
+          "url": "https://github.com/sherwinvishesh/bungee",
+          "language": "TypeScript",
+          "stars": 707,
+          "summary": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+          "why": "Tagged automation. 6 days old, about 118 stars a day, Apache-2.0 license."
+        },
+        {
+          "name": "resarytrew/bookworm",
+          "url": "https://github.com/resarytrew/bookworm",
+          "language": "TypeScript",
+          "stars": 252,
+          "summary": "Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf.",
+          "why": "Tagged nextjs. 3 days old, about 84 stars a day, MIT license."
+        },
+        {
+          "name": "LocalMaxxer/LocalMaxxer",
+          "url": "https://github.com/LocalMaxxer/LocalMaxxer",
+          "language": "Rust",
+          "stars": 1017,
+          "summary": "Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.",
+          "why": "Tagged local-llm. 14 days old, about 73 stars a day, MIT license."
+        }
+      ]
+    },
+    {
       "date": "2026-12-29",
       "repos": [
         {
