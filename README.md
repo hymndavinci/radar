@@ -5,27 +5,27 @@ Five open-source repositories worth a look, every day. The focus is AI agents, d
 [![Build](https://github.com/hymndavinci/radar/actions/workflows/build.yml/badge.svg)](https://github.com/hymndavinci/radar/actions/workflows/build.yml)
 
 <!-- latest:start -->
-## Latest: 2026-12-30
+## Latest: 2026-12-31
 
-1. **[future-agi/omega](https://github.com/future-agi/omega)** — `TypeScript` · `7,773 stars`
-   - Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)
-   - Tagged ai-agents. 19 days old, about 409 stars a day, Apache-2.0 license.
+1. **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** — `JavaScript` · `34,703 stars`
+   - A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By…
+   - Tagged ai-agents. 95 days old, about 365 stars a day, custom license.
 
-2. **[INK-Q/agy-fast](https://github.com/INK-Q/agy-fast)** — `TypeScript` · `6,565 stars`
-   - Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.
-   - Tagged developer-tools. 40 days old, about 164 stars a day, MIT license.
+2. **[RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism)** — `JavaScript` · `6,446 stars`
+   - Modular optical UI, Borealis theme DLC gallery, 31 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)
+   - Tagged developer-tools. 43 days old, about 150 stars a day, GPL-3.0 license.
 
-3. **[sherwinvishesh/bungee](https://github.com/sherwinvishesh/bungee)** — `TypeScript` · `707 stars`
-   - The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.
-   - Tagged automation. 6 days old, about 118 stars a day, Apache-2.0 license.
+3. **[n8n-io/nod](https://github.com/n8n-io/nod)** — `TypeScript` · `8,208 stars`
+   - Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By…
+   - Tagged automation. 96 days old, about 86 stars a day, Apache-2.0 license.
 
-4. **[resarytrew/bookworm](https://github.com/resarytrew/bookworm)** — `TypeScript` · `252 stars`
-   - Bookworm is a 3D PDF, EPUB, FB2, TXT reader with realistic page turns, handwritten annotations, adjustable lighting and a browser-local bookshelf.
-   - Tagged nextjs. 3 days old, about 84 stars a day, MIT license.
+4. **[NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate)** — `JavaScript` · `4,523 stars`
+   - A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.
+   - Tagged frontend. 62 days old, about 73 stars a day, MIT license.
 
-5. **[LocalMaxxer/LocalMaxxer](https://github.com/LocalMaxxer/LocalMaxxer)** — `Rust` · `1,017 stars`
-   - Qwen 4 at 100 tok/s and DeepSeek V4.1 at 30 tok/s on an 8 GB GPU. Private, offline and free. Rust + Vulkan engine for Windows, Mac and Linux.
-   - Tagged local-llm. 14 days old, about 73 stars a day, MIT license.
+5. **[Joker-x-dev/DeftHand](https://github.com/Joker-x-dev/DeftHand)** — `Kotlin` · `1,062 stars`
+   - An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.
+   - Tagged local-llm. 18 days old, about 59 stars a day, GPL-3.0 license.
 <!-- latest:end -->
 
 ## Follow along
@@ -41,6 +41,7 @@ Star counts are from the day each repository was featured.
 <!-- archive:start -->
 | Date | Repositories |
 | :--- | :--- |
+| [2026-12-31](./digests/2026-12-31.md) | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) · [nod](https://github.com/n8n-io/nod) · [reanimate](https://github.com/NiazMorshed2007/reanimate) · [DeftHand](https://github.com/Joker-x-dev/DeftHand) |
 | [2026-12-30](./digests/2026-12-30.md) | [omega](https://github.com/future-agi/omega) · [agy-fast](https://github.com/INK-Q/agy-fast) · [bungee](https://github.com/sherwinvishesh/bungee) · [bookworm](https://github.com/resarytrew/bookworm) · [LocalMaxxer](https://github.com/LocalMaxxer/LocalMaxxer) |
 | [2026-12-29](./digests/2026-12-29.md) | [Game-Anything](https://github.com/HKUDS/Game-Anything) · [tern](https://github.com/stencil-hq/tern) · [agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) · [dossier](https://github.com/AienTech/dossier) · [StarDive](https://github.com/starixs/StarDive) |
 | [2026-12-28](./digests/2026-12-28.md) | [magpie](https://github.com/yetone/magpie) · [simbox](https://github.com/anshpay/simbox) · [sleepytoken](https://github.com/erkamyaman/sleepytoken) · [cuedesign](https://github.com/madewithcue/cuedesign) · [neonclipping](https://github.com/iamajmeena/neonclipping) |

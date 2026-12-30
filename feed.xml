@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>lemo-opuscar, obsidian-prism, nod, reanimate, DeftHand</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-31.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-31.md</guid>
+      <pubDate>Thu, 31 Dec 2026 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/lemomo-ai/lemo-opuscar&quot;&gt;lemomo-ai/lemo-opuscar&lt;/a&gt; (JavaScript): A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By… Tagged ai-agents. 95 days old, about 365 stars a day, custom license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/RMvdesi/obsidian-prism&quot;&gt;RMvdesi/obsidian-prism&lt;/a&gt; (JavaScript): Modular optical UI, Borealis theme DLC gallery, 31 on-demand channels, 11 locales, 512K vial &amp;amp; Codex workflow suite for Antigravity (GPL-3.0) Tagged developer-tools. 43 days old, about 150 stars a day, GPL-3.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/n8n-io/nod&quot;&gt;n8n-io/nod&lt;/a&gt; (TypeScript): Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By… Tagged automation. 96 days old, about 86 stars a day, Apache-2.0 license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/NiazMorshed2007/reanimate&quot;&gt;NiazMorshed2007/reanimate&lt;/a&gt; (JavaScript): A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same. Tagged frontend. 62 days old, about 73 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Joker-x-dev/DeftHand&quot;&gt;Joker-x-dev/DeftHand&lt;/a&gt; (Kotlin): An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros. Tagged local-llm. 18 days old, about 59 stars a day, GPL-3.0 license.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>omega, agy-fast, bungee, bookworm, LocalMaxxer</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-30.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-30.md</guid>

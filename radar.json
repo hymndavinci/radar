@@ -1,6 +1,51 @@
 {
   "digests": [
     {
+      "date": "2026-12-31",
+      "repos": [
+        {
+          "name": "lemomo-ai/lemo-opuscar",
+          "url": "https://github.com/lemomo-ai/lemo-opuscar",
+          "language": "JavaScript",
+          "stars": 34703,
+          "summary": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By…",
+          "why": "Tagged ai-agents. 95 days old, about 365 stars a day, custom license."
+        },
+        {
+          "name": "RMvdesi/obsidian-prism",
+          "url": "https://github.com/RMvdesi/obsidian-prism",
+          "language": "JavaScript",
+          "stars": 6446,
+          "summary": "Modular optical UI, Borealis theme DLC gallery, 31 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)",
+          "why": "Tagged developer-tools. 43 days old, about 150 stars a day, GPL-3.0 license."
+        },
+        {
+          "name": "n8n-io/nod",
+          "url": "https://github.com/n8n-io/nod",
+          "language": "TypeScript",
+          "stars": 8208,
+          "summary": "Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By…",
+          "why": "Tagged automation. 96 days old, about 86 stars a day, Apache-2.0 license."
+        },
+        {
+          "name": "NiazMorshed2007/reanimate",
+          "url": "https://github.com/NiazMorshed2007/reanimate",
+          "language": "JavaScript",
+          "stars": 4523,
+          "summary": "A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.",
+          "why": "Tagged frontend. 62 days old, about 73 stars a day, MIT license."
+        },
+        {
+          "name": "Joker-x-dev/DeftHand",
+          "url": "https://github.com/Joker-x-dev/DeftHand",
+          "language": "Kotlin",
+          "stars": 1062,
+          "summary": "An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.",
+          "why": "Tagged local-llm. 18 days old, about 59 stars a day, GPL-3.0 license."
+        }
+      ]
+    },
+    {
       "date": "2026-12-30",
       "repos": [
         {
