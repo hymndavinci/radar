@@ -5,27 +5,27 @@ Five open-source repositories worth a look, every day. The focus is AI agents, d
 [![Build](https://github.com/hymndavinci/radar/actions/workflows/build.yml/badge.svg)](https://github.com/hymndavinci/radar/actions/workflows/build.yml)
 
 <!-- latest:start -->
-## Latest: 2026-12-31
+## Latest: 2027-01-01
 
-1. **[lemomo-ai/lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar)** — `JavaScript` · `34,703 stars`
-   - A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By…
-   - Tagged ai-agents. 95 days old, about 365 stars a day, custom license.
+1. **[DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)** — `Python` · `3,748 stars`
+   - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
+   - Tagged ai-agents. 1 day old, about 3,748 stars a day, MIT license.
 
-2. **[RMvdesi/obsidian-prism](https://github.com/RMvdesi/obsidian-prism)** — `JavaScript` · `6,446 stars`
-   - Modular optical UI, Borealis theme DLC gallery, 31 on-demand channels, 11 locales, 512K vial & Codex workflow suite for Antigravity (GPL-3.0)
-   - Tagged developer-tools. 43 days old, about 150 stars a day, GPL-3.0 license.
+2. **[farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x)** — `JavaScript` · `1,166 stars`
+   - Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.
+   - Tagged developer-tools. 3 days old, about 389 stars a day, MIT license.
 
-3. **[n8n-io/nod](https://github.com/n8n-io/nod)** — `TypeScript` · `8,208 stars`
-   - Open source personal agent with its own computer. It chases invoices, preps your calls and cancels trials on real websites, and asks before it acts. Runs on your machine with the model you choose. By…
-   - Tagged automation. 96 days old, about 86 stars a day, Apache-2.0 license.
+3. **[CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian)** — `C` · `3,524 stars`
+   - 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏
+   - Tagged automation. 47 days old, about 75 stars a day, MIT license.
 
-4. **[NiazMorshed2007/reanimate](https://github.com/NiazMorshed2007/reanimate)** — `JavaScript` · `4,523 stars`
-   - A Claude Code skill that reverse-engineers any animation frame by frame, then proves the copy moves the same.
-   - Tagged frontend. 62 days old, about 73 stars a day, MIT license.
+4. **[scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)** — `JavaScript` · `2,319 stars`
+   - Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on…
+   - Tagged frontend. 38 days old, about 61 stars a day, custom license.
 
-5. **[Joker-x-dev/DeftHand](https://github.com/Joker-x-dev/DeftHand)** — `Kotlin` · `1,062 stars`
-   - An all-purpose phone agent: describe what you want and it operates your phone, or automate repeat work with rules and macros.
-   - Tagged local-llm. 18 days old, about 59 stars a day, GPL-3.0 license.
+5. **[mw00/MayaEngine](https://github.com/mw00/MayaEngine)** — `C++` · `4,622 stars`
+   - An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.
+   - Tagged local-llm. 85 days old, about 54 stars a day, MIT license.
 <!-- latest:end -->
 
 ## Follow along
@@ -41,6 +41,7 @@ Star counts are from the day each repository was featured.
 <!-- archive:start -->
 | Date | Repositories |
 | :--- | :--- |
+| [2027-01-01](./digests/2027-01-01.md) | [wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) · [not-just-x](https://github.com/farrashaykar/not-just-x) · [mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) · [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) · [MayaEngine](https://github.com/mw00/MayaEngine) |
 | [2026-12-31](./digests/2026-12-31.md) | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) · [nod](https://github.com/n8n-io/nod) · [reanimate](https://github.com/NiazMorshed2007/reanimate) · [DeftHand](https://github.com/Joker-x-dev/DeftHand) |
 | [2026-12-30](./digests/2026-12-30.md) | [omega](https://github.com/future-agi/omega) · [agy-fast](https://github.com/INK-Q/agy-fast) · [bungee](https://github.com/sherwinvishesh/bungee) · [bookworm](https://github.com/resarytrew/bookworm) · [LocalMaxxer](https://github.com/LocalMaxxer/LocalMaxxer) |
 | [2026-12-29](./digests/2026-12-29.md) | [Game-Anything](https://github.com/HKUDS/Game-Anything) · [tern](https://github.com/stencil-hq/tern) · [agent-autoloop](https://github.com/KKKKhazix/agent-autoloop) · [dossier](https://github.com/AienTech/dossier) · [StarDive](https://github.com/starixs/StarDive) |

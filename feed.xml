@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>wet-pixels, not-just-x, mdldm-maitian, ai-studio-skill, MayaEngine</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2027-01-01.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2027-01-01.md</guid>
+      <pubDate>Fri, 01 Jan 2027 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/DeadInternetStudios/wet-pixels&quot;&gt;DeadInternetStudios/wet-pixels&lt;/a&gt; (Python): Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot. Tagged ai-agents. 1 day old, about 3,748 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/farrashaykar/not-just-x&quot;&gt;farrashaykar/not-just-x&lt;/a&gt; (JavaScript): Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required. Tagged developer-tools. 3 days old, about 389 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/CzzzzzzJ/mdldm-maitian&quot;&gt;CzzzzzzJ/mdldm-maitian&lt;/a&gt; (C): 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏 Tagged automation. 47 days old, about 75 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/scrolltide/ai-studio-skill&quot;&gt;scrolltide/ai-studio-skill&lt;/a&gt; (JavaScript): Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on… Tagged frontend. 38 days old, about 61 stars a day, custom license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/mw00/MayaEngine&quot;&gt;mw00/MayaEngine&lt;/a&gt; (C++): An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own. Tagged local-llm. 85 days old, about 54 stars a day, MIT license.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>lemo-opuscar, obsidian-prism, nod, reanimate, DeftHand</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-31.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2026-12-31.md</guid>
