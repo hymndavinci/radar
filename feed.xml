@@ -7,6 +7,13 @@
     <description>Five open-source repositories worth a look, every day.</description>
     <language>en</language>
     <item>
+      <title>FreeHand, floorplan, voicedive, oil-ui, Plumb</title>
+      <link>https://github.com/hymndavinci/radar/blob/main/digests/2027-01-02.md</link>
+      <guid>https://github.com/hymndavinci/radar/blob/main/digests/2027-01-02.md</guid>
+      <pubDate>Sat, 02 Jan 2027 02:00:00 GMT</pubDate>
+      <description>&lt;ol&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/microsoft/FreeHand&quot;&gt;microsoft/FreeHand&lt;/a&gt; (Python): The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages… Tagged ai-agents. 45 days old, about 347 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/haydenschmitty/floorplan&quot;&gt;haydenschmitty/floorplan&lt;/a&gt; (JavaScript): See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex. Tagged developer-tools. 66 days old, about 133 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/KinGao294/voicedive&quot;&gt;KinGao294/voicedive&lt;/a&gt; (Swift): 🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your… Tagged automation. 1 day old, about 443 stars a day, custom license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/oil-oil/oil-ui&quot;&gt;oil-oil/oil-ui&lt;/a&gt; (Python): UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。 Tagged frontend. 93 days old, about 54 stars a day, MIT license.&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://github.com/Exploit-Garbage/Plumb&quot;&gt;Exploit-Garbage/Plumb&lt;/a&gt; (Python): Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces. Tagged appsec. 20 days old, about 50 stars a day, Apache-2.0 license.&lt;/li&gt;&lt;/ol&gt;</description>
+    </item>
+    <item>
       <title>wet-pixels, not-just-x, mdldm-maitian, ai-studio-skill, MayaEngine</title>
       <link>https://github.com/hymndavinci/radar/blob/main/digests/2027-01-01.md</link>
       <guid>https://github.com/hymndavinci/radar/blob/main/digests/2027-01-01.md</guid>

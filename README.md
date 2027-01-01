@@ -5,27 +5,27 @@ Five open-source repositories worth a look, every day. The focus is AI agents, d
 [![Build](https://github.com/hymndavinci/radar/actions/workflows/build.yml/badge.svg)](https://github.com/hymndavinci/radar/actions/workflows/build.yml)
 
 <!-- latest:start -->
-## Latest: 2027-01-01
+## Latest: 2027-01-02
 
-1. **[DeadInternetStudios/wet-pixels](https://github.com/DeadInternetStudios/wet-pixels)** — `Python` · `3,748 stars`
-   - Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
-   - Tagged ai-agents. 1 day old, about 3,748 stars a day, MIT license.
+1. **[microsoft/FreeHand](https://github.com/microsoft/FreeHand)** — `Python` · `15,622 stars`
+   - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages…
+   - Tagged ai-agents. 45 days old, about 347 stars a day, MIT license.
 
-2. **[farrashaykar/not-just-x](https://github.com/farrashaykar/not-just-x)** — `JavaScript` · `1,166 stars`
-   - Anti-slop and humanizer skill for every medium: English and Indonesian, with beta Mandarin, Japanese, Korean and French. Detects machine-made habits, keeps facts and voice. No frontier model required.
-   - Tagged developer-tools. 3 days old, about 389 stars a day, MIT license.
+2. **[haydenschmitty/floorplan](https://github.com/haydenschmitty/floorplan)** — `JavaScript` · `8,808 stars`
+   - See how your app actually fits together. An interactive, plain-English map of your codebase, drawn by Claude or Codex.
+   - Tagged developer-tools. 66 days old, about 133 stars a day, MIT license.
 
-3. **[CzzzzzzJ/mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian)** — `C` · `3,524 stars`
-   - 麦田：自媒体多平台发布中控与数据监控（B站/抖音/小红书/视频号/YouTube/X），飞书卡片通知 + 数据大屏
-   - Tagged automation. 47 days old, about 75 stars a day, MIT license.
+3. **[KinGao294/voicedive](https://github.com/KinGao294/voicedive)** — `Swift` · `443 stars`
+   - 🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your…
+   - Tagged automation. 1 day old, about 443 stars a day, custom license.
 
-4. **[scrolltide/ai-studio-skill](https://github.com/scrolltide/ai-studio-skill)** — `JavaScript` · `2,319 stars`
-   - Free Claude skill for websites that move when you scroll: scroll films, layered parallax, self-drawing paths. Built from the real source of Scrolltide builds and checked at scroll checkpoints on…
-   - Tagged frontend. 38 days old, about 61 stars a day, custom license.
+4. **[oil-oil/oil-ui](https://github.com/oil-oil/oil-ui)** — `Python` · `5,020 stars`
+   - UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。
+   - Tagged frontend. 93 days old, about 54 stars a day, MIT license.
 
-5. **[mw00/MayaEngine](https://github.com/mw00/MayaEngine)** — `C++` · `4,622 stars`
-   - An inference engine that runs large language models locally on NVIDIA, AMD, and Intel hardware you already own.
-   - Tagged local-llm. 85 days old, about 54 stars a day, MIT license.
+5. **[Exploit-Garbage/Plumb](https://github.com/Exploit-Garbage/Plumb)** — `Python` · `1,008 stars`
+   - Autonomous multi-agent 0-day vulnerability research system for closed-source, self-hosted software — real deployment, live RCE verification, and full reasoning traces.
+   - Tagged appsec. 20 days old, about 50 stars a day, Apache-2.0 license.
 <!-- latest:end -->
 
 ## Follow along
@@ -41,6 +41,7 @@ Star counts are from the day each repository was featured.
 <!-- archive:start -->
 | Date | Repositories |
 | :--- | :--- |
+| [2027-01-02](./digests/2027-01-02.md) | [FreeHand](https://github.com/microsoft/FreeHand) · [floorplan](https://github.com/haydenschmitty/floorplan) · [voicedive](https://github.com/KinGao294/voicedive) · [oil-ui](https://github.com/oil-oil/oil-ui) · [Plumb](https://github.com/Exploit-Garbage/Plumb) |
 | [2027-01-01](./digests/2027-01-01.md) | [wet-pixels](https://github.com/DeadInternetStudios/wet-pixels) · [not-just-x](https://github.com/farrashaykar/not-just-x) · [mdldm-maitian](https://github.com/CzzzzzzJ/mdldm-maitian) · [ai-studio-skill](https://github.com/scrolltide/ai-studio-skill) · [MayaEngine](https://github.com/mw00/MayaEngine) |
 | [2026-12-31](./digests/2026-12-31.md) | [lemo-opuscar](https://github.com/lemomo-ai/lemo-opuscar) · [obsidian-prism](https://github.com/RMvdesi/obsidian-prism) · [nod](https://github.com/n8n-io/nod) · [reanimate](https://github.com/NiazMorshed2007/reanimate) · [DeftHand](https://github.com/Joker-x-dev/DeftHand) |
 | [2026-12-30](./digests/2026-12-30.md) | [omega](https://github.com/future-agi/omega) · [agy-fast](https://github.com/INK-Q/agy-fast) · [bungee](https://github.com/sherwinvishesh/bungee) · [bookworm](https://github.com/resarytrew/bookworm) · [LocalMaxxer](https://github.com/LocalMaxxer/LocalMaxxer) |
